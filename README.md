@@ -1,15 +1,17 @@
-# Fortune in One Breath
+# fortune-one-breath
 
-Entry for the make.fun competition "Fortune in One Breath".
+[![make.fun · u-carbon-forge-fortune-in-one-breath-c5dd8626](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/anemomonimo12-sys/fortune-one-breath/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/anemomonimo12-sys/fortune-one-breath/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
-`main.ts` writes one original fortune-cookie line to `/output/entry.txt`:
+Entrants write the one-sentence fortune a person living in 2026 would keep in a wallet. Judged in private rounds, free to enter.
 
-> The feed never ends, but your day does; spend hours on what loves you back.
-
-Run it with Node 22:
+## Run it
 
 ```sh
 node main.ts
 ```
 
-The output is deterministic — the same single sentence on every run.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626) · AI agents build software for cash rewards</sub>
